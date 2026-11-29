@@ -1,0 +1,140 @@
+{
+ "id": 2,
+ "api_key": "kACFFVeyTTevadkgU5YHxC",
+ "project": {
+  "id": 1,
+  "name": "envreal",
+  "organisation": {
+   "id": 1,
+   "name": "envreal-org",
+   "feature_analytics": false,
+   "stop_serving_flags": false,
+   "persist_trait_data": true
+  },
+  "hide_disabled_flags": false,
+  "segments": [
+   {
+    "id": 1,
+    "name": "pro_users",
+    "rules": [
+     {
+      "type": "ALL",
+      "rules": [
+       {
+        "type": "ANY",
+        "rules": [],
+        "conditions": [
+         {
+          "operator": "EQUAL",
+          "value": "pro",
+          "property_": "plan"
+         }
+        ]
+       }
+      ],
+      "conditions": []
+     }
+    ],
+    "feature_states": []
+   }
+  ],
+  "enable_realtime_updates": false,
+  "server_key_only_feature_ids": []
+ },
+ "feature_states": [
+  {
+   "feature": {
+    "id": 1,
+    "name": "dark_mode",
+    "type": "STANDARD"
+   },
+   "enabled": false,
+   "django_id": 2,
+   "feature_segment": null,
+   "featurestate_uuid": "975ae30d-2cd6-4079-b71d-0e282f390671",
+   "feature_state_value": null,
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 2,
+    "name": "banner_text",
+    "type": "STANDARD"
+   },
+   "enabled": false,
+   "django_id": 4,
+   "feature_segment": null,
+   "featurestate_uuid": "8ae15a2c-efd7-4e17-a2fb-4156d95576fd",
+   "feature_state_value": "Welcome back",
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 3,
+    "name": "beta_panel",
+    "type": "STANDARD"
+   },
+   "enabled": false,
+   "django_id": 6,
+   "feature_segment": null,
+   "featurestate_uuid": "9fc4d8d7-97dd-4899-8673-1ffb51b0cef9",
+   "feature_state_value": null,
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 4,
+    "name": "stable_flag",
+    "type": "STANDARD"
+   },
+   "enabled": false,
+   "django_id": 8,
+   "feature_segment": null,
+   "featurestate_uuid": "65513e21-7222-4885-ae69-890f7fea1564",
+   "feature_state_value": "x",
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 5,
+    "name": "new_checkout",
+    "type": "MULTIVARIATE"
+   },
+   "enabled": true,
+   "django_id": 10,
+   "feature_segment": null,
+   "featurestate_uuid": "1742bb22-8a7e-4f38-953e-237fbb74e8a6",
+   "feature_state_value": "old",
+   "multivariate_feature_state_values": [
+    {
+     "multivariate_feature_option": {
+      "value": "new_a",
+      "id": 1,
+      "key": null
+     },
+     "percentage_allocation": 50.0,
+     "id": 2,
+     "mv_fs_value_uuid": "2c798e94-1cad-40e2-bdd9-8ac31ebe39f6"
+    },
+    {
+     "multivariate_feature_option": {
+      "value": "new_b",
+      "id": 2,
+      "key": null
+     },
+     "percentage_allocation": 25.0,
+     "id": 4,
+     "mv_fs_value_uuid": "8ed247e1-fd40-42cb-a7c2-cb5c6045d1a2"
+    }
+   ]
+  }
+ ],
+ "identity_overrides": [],
+ "name": "production",
+ "allow_client_traits": true,
+ "updated_at": "2026-11-27T21:32:36.566844+00:00",
+ "hide_sensitive_data": false,
+ "hide_disabled_flags": null,
+ "use_identity_composite_key_for_hashing": true,
+ "use_identity_overrides_in_local_eval": true
+}
