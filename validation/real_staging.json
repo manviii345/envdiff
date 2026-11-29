@@ -1,0 +1,156 @@
+{
+ "id": 1,
+ "api_key": "229s6qVhGTTSRuVvXMGfb3",
+ "project": {
+  "id": 1,
+  "name": "envreal",
+  "organisation": {
+   "id": 1,
+   "name": "envreal-org",
+   "feature_analytics": false,
+   "stop_serving_flags": false,
+   "persist_trait_data": true
+  },
+  "hide_disabled_flags": false,
+  "segments": [
+   {
+    "id": 1,
+    "name": "pro_users",
+    "rules": [
+     {
+      "type": "ALL",
+      "rules": [
+       {
+        "type": "ANY",
+        "rules": [],
+        "conditions": [
+         {
+          "operator": "EQUAL",
+          "value": "pro",
+          "property_": "plan"
+         }
+        ]
+       }
+      ],
+      "conditions": []
+     }
+    ],
+    "feature_states": [
+     {
+      "feature": {
+       "id": 3,
+       "name": "beta_panel",
+       "type": "STANDARD"
+      },
+      "enabled": true,
+      "django_id": 11,
+      "feature_segment": {
+       "priority": 1
+      },
+      "featurestate_uuid": "b2f5bfa8-1e84-4bdf-9d23-77ce798ec9ee",
+      "feature_state_value": null,
+      "multivariate_feature_state_values": []
+     }
+    ]
+   }
+  ],
+  "enable_realtime_updates": false,
+  "server_key_only_feature_ids": []
+ },
+ "feature_states": [
+  {
+   "feature": {
+    "id": 1,
+    "name": "dark_mode",
+    "type": "STANDARD"
+   },
+   "enabled": true,
+   "django_id": 1,
+   "feature_segment": null,
+   "featurestate_uuid": "b2888aa0-a4cf-4714-afd6-3a8097e6ac58",
+   "feature_state_value": null,
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 2,
+    "name": "banner_text",
+    "type": "STANDARD"
+   },
+   "enabled": false,
+   "django_id": 3,
+   "feature_segment": null,
+   "featurestate_uuid": "10a4fa0f-279f-4f85-9477-c9f33f5d8f4c",
+   "feature_state_value": "Welcome",
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 3,
+    "name": "beta_panel",
+    "type": "STANDARD"
+   },
+   "enabled": false,
+   "django_id": 5,
+   "feature_segment": null,
+   "featurestate_uuid": "9fa993ac-5ccb-4468-9258-0454c5d9274a",
+   "feature_state_value": null,
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 4,
+    "name": "stable_flag",
+    "type": "STANDARD"
+   },
+   "enabled": false,
+   "django_id": 7,
+   "feature_segment": null,
+   "featurestate_uuid": "d5988278-ec33-4811-9619-0045440310c8",
+   "feature_state_value": "x",
+   "multivariate_feature_state_values": []
+  },
+  {
+   "feature": {
+    "id": 5,
+    "name": "new_checkout",
+    "type": "MULTIVARIATE"
+   },
+   "enabled": true,
+   "django_id": 9,
+   "feature_segment": null,
+   "featurestate_uuid": "f1cd71f2-8bff-4e14-bda9-f6717d032a05",
+   "feature_state_value": "old",
+   "multivariate_feature_state_values": [
+    {
+     "multivariate_feature_option": {
+      "value": "new_a",
+      "id": 1,
+      "key": null
+     },
+     "percentage_allocation": 50.0,
+     "id": 1,
+     "mv_fs_value_uuid": "171c3e6c-ecb6-468d-bddc-c9aa6d177925"
+    },
+    {
+     "multivariate_feature_option": {
+      "value": "new_b",
+      "id": 2,
+      "key": null
+     },
+     "percentage_allocation": 25.0,
+     "id": 3,
+     "mv_fs_value_uuid": "0d96b5ab-5248-4bee-af11-adfd4b519645"
+    }
+   ]
+  }
+ ],
+ "identity_overrides": [],
+ "name": "staging",
+ "allow_client_traits": true,
+ "updated_at": "2026-11-27T21:32:36.425483+00:00",
+ "hide_sensitive_data": false,
+ "hide_disabled_flags": null,
+ "use_identity_composite_key_for_hashing": true,
+ "use_identity_overrides_in_local_eval": true
+}
