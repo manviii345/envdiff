@@ -1,0 +1,2 @@
+flagsmith==6.7.0
+flagsmith-flag-engine==11.1.2

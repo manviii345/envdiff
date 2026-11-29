@@ -1,0 +1,8 @@
+# Provenance and AI use
+
+- Written with AI assistance: an AI assistant working for the author wrote the code, tests, docs and validation scripts during Toggle Wars (27 to 28 Nov 2026).
+- Another participant, who is entering a different track with a different project, sent a short text description of his own project on 27 Nov. It conveyed the general idea of comparing what two environments serve, the approach of classifying the cause of a difference, the size of his test suite and fixture results, and a finding that multivariate variants are bucketed per feature state. No code was shared at that point. Participants had asked in the hackathon questions forum whether two separate solo entries could share ideas, research and test results while each writes their own code; the reply on the thread was yes (the replier's organiser role is not verified).
+- Later the assistant received that participant's source, tests and fixtures for a validation and documentation task for his project only, and read them. There is no permission to publish or reuse his code, and none of it is included here.
+- No code or fixture data was copied. A line-by-line text comparison found no matching code lines, which shows no verbatim copying by that method but does not prove there was no influence. By the assistant's account, the first version was written before it saw his code; later changes (two fixes, tests, validation, docs) came after that exposure and cannot be shown to be free of influence.
+- Method differs from his: envdiff evaluates two exported environment documents offline with the official Flagsmith SDK and engine; it does not call a server.
+- Not claimed: that the organisers have approved this arrangement.
